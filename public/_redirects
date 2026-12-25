@@ -1,6 +1,9 @@
 # Static pages
 /create    /create.html    200
 
+# The Pod Unwrapped moved from /wrapped: keep old links working
+/yearofmusic/wrapped/*    /yearofmusic/unwrapped/:splat    301
+
 # Club routes
 /*/dashboard    /dashboard.html    200
 /*    /club-login.html    200
